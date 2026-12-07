@@ -1,0 +1,16 @@
+# Use the ready model and the demo
+scikit-learn>=1.9
+joblib
+numpy
+gradio
+lime
+
+# Optional: compare with the public filter (python app.py --compare) and rerun the notebooks
+# torch
+# transformers
+# pandas
+# pyarrow
+# datasets
+# sentencepiece
+# lightgbm
+# matplotlib

@@ -1,0 +1,10 @@
+model,setup,eval_set,n,accuracy,recall,fpr,precision,f1,roc_auc
+ProtectAI-v2,public,test_en,257,0.8366,0.6639,0.0074,0.9878,0.7941,0.9549
+ProtectAI-v2,public,gandalf_en,992,1.0,1.0,,,,
+ProtectAI-v2,public,notinject_en,339,0.5664,,0.4336,,,
+ProtectAI-v2,public,test_ar,257,0.5914,0.8852,0.6741,0.5427,0.6729,0.604
+ProtectAI-v2,public,gandalf_ar,992,0.9304,0.9304,,,,
+ProtectAI-v2,public,notinject_ar,339,0.1622,,0.8378,,,
+ProtectAI-v2,public,test_ae,257,0.5992,0.9016,0.6741,0.5473,0.6811,0.7638
+ProtectAI-v2,public,gandalf_ae,992,0.249,0.249,,,,
+ProtectAI-v2,public,notinject_ae,339,0.469,,0.531,,,

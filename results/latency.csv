@@ -1,0 +1,3 @@
+model,ms_cpu,ms_gpu
+LogReg (char),1.26,
+XLM-R,79.34,13.66
