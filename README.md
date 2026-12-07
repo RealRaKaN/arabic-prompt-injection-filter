@@ -36,6 +36,8 @@ Adding machine-translated Arabic and converted Arabized English to the training 
 
 Type a message in English, Arabic or Arabized English and the page shows whether the filter blocks it, the attack probability, and which words pushed the decision. The model runs inside your browser, so nothing needs to be installed and nothing you type is sent anywhere. The page gives the same scores as the Python model (largest difference 0.000001 on 3,008 test messages).
 
+A switch at the top of the page runs the public filter (ProtectAI DeBERTa-v3 v2) on the same message, so the two can be compared side by side. The public filter also runs in the browser, but it downloads about 740 MB from Hugging Face the first time you pick it. The page lists 24 test messages in the three forms, and each filter gets some of them wrong.
+
 ## Results
 
 All numbers are on held-out test data. The test set has 257 prompts per form (122 attacks, 135 harmless). Gandalf (992 short attacks in a new style) and NotInject (339 harmless prompts full of trigger words) are extra test sets that no model was trained on.
@@ -94,7 +96,7 @@ All training ran on Kaggle (CPU for the classical models, a T4 GPU for XLM-R).
 ## Repository layout
 
 ```
-docs/                        the try-it page (GitHub Pages): index.html, filter.js, model.json
+docs/                        the try-it page (GitHub Pages): index.html, filter.js, public.js, model.json
 pi_filter.py                 the filter in Python: check(), explain(), normalize()
 app.py                       Gradio demo (add --compare for the public filter)
 models/
